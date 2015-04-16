@@ -12,64 +12,70 @@ Teilnehmer:
 Protokollant: Philipp
 
 Besprochene Themen:
-	Vorstellungsrunde: Wer kann was?
-		* Philipp:
-		  * ?. Mastersemester (welcher Master?), Nebenfach: Informatik
-		  * Motivation:
-		  * Stärken: Programmieren? 
-		* Benedikt:
-		  * ?. Mastersemester (welcher Master ?), Nebenfach: ?
-		  * Motivation:
-		  * Stärken: 
-		* Simon:
-		  * ...
-		  *
-		  *
-		* Annika:
-		  * 2. Mastersemester (Mathmatik)
-		  * Motivation: Interesse an Optimierung, "echtes" Problem lösen
-		  * Stärken: Organisation, Theorie
+* Vorstellungsrunde: Wer kann was?
 
-	General Setup:
-		* zu benuzende Programme:
-			* Dropbox (eingerichtet von Benedikt)
-    			* Github
-        			https://github.com Anmelden und Programm installieren
-        			http://git-scm.com/docs/gittutorial (Git Tutorial sehr ausführlich)
-        			https://github.com/Laetus/realtime-optimization Link zum Repo
-			* Whatsapp:
-				http://beste-apps.chip.de/android/app/whatsapp-messenger-apk-android-app,cxo.58151052/
-			* Skype
+ * Philipp:
+   * ?. Mastersemester (welcher Master?), Nebenfach: Informatik
+    * Motivation:
+    * Stärken: Programmieren?
 
-		* Interne Sprache deutsch - nach außen hin englisch
 
-	Elevator Pitch
-		* grobe Gliederung:
-			Intro people (15s)
+ * Benedikt:
+   * ?. Mastersemester (welcher Master ?), Nebenfach: ?
+    * Motivation:
+    * Stärken: 
+
+
+ * Simon:
+   * ...
+    *
+    *
+
+
+ * Annika:
+   * 2. Mastersemester (Mathmatik)
+    * Motivation: Interesse an Optimierung, "echtes" Problem lösen
+    * Stärken: Organisation, Theorie
+
+* General Setup:
+ zu benuzende Programme:
+  * Dropbox (eingerichtet von Benedikt)
+  * Github 
+    * https://github.com Anmelden und Programm installieren
+    * http://git-scm.com/docs/gittutorial (Git Tutorial sehr ausführlich)
+    * https://github.com/Laetus/realtime-optimization Link zum Repo
+  * Whatsapp:
+    * http://beste-apps.chip.de/android/app/whatsapp-messenger-apk-android-app,cxo.58151052/
+  * Skype
+    * Interne Sprache deutsch - nach außen hin englisch
+
+* Elevator Pitch
+  * grobe Gliederung:
+			* Intro people (15s)
 			Hey we are the Quadrocopters, this is Annika,
 			Benedikt, Philipp and me: Simon.
 
-    			Intro project (50s)
+    			* Intro project (50s)
     			Optimal control of a quadrocopter, for instance battery saving,
 			fast, stable flight, ...
     			Goal: Simulate the quadrocopter for various circumstances
 
-			Challenges (50s)
+			* Challenges (50s)
     			correct modelling of the problem
     			stochastic parameters like wind
     			limited computational power
     			it's realtime
 		* Simon soll vortragen
 
-	Spannende Fragen (evtl. an Betreuer)
+* Spannende Fragen (evtl. an Betreuer)
 		* Welchen Einfluss haben wir auf die Wahl von x?
 		* Ist die Trajektorie gegeben?
 
-Aufgaben:
+* Aufgaben:
 	* alle: Paper lesen
 	* Simon: bis Mittwoch zu Vorlesung Elevator Pitch ausarbeiten
 
-Nächstes Treffen:
+* Nächstes Treffen:
 	* Mi. 15.04. in der Vorlesung
 
 

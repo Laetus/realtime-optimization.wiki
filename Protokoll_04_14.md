@@ -15,9 +15,13 @@ Protokollant: Philipp
 * Vorstellungsrunde: Wer kann was?
 
  * Philipp:
-   * ?. Mastersemester (welcher Master?), Nebenfach: Informatik
-    * Motivation:
-    * Stärken: Programmieren?
+   * 3. Mastersemester Science and Engineering, Nebenfach: Informatik
+    * Motivation: Projektarbeit kennen lernen und praktische Erfahrung sammeln
+    * Stärken: 
+       * Programmieren: Java, Matlab, Python, etwas C
+       * Git
+       * Machine Learning
+
 
 
  * Benedikt:

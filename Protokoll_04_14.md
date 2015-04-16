@@ -11,7 +11,7 @@ Teilnehmer:
 
 Protokollant: Philipp
 
-Besprochene Themen:
+**Besprochene Themen:**
 * Vorstellungsrunde: Wer kann was?
 
  * Philipp:
@@ -51,31 +51,30 @@ Besprochene Themen:
 
 * Elevator Pitch
   * grobe Gliederung:
-			* Intro people (15s)
-			Hey we are the Quadrocopters, this is Annika,
-			Benedikt, Philipp and me: Simon.
+    * Intro people (15s)
+Hey we are the Quadrocopters, this is Annika,Benedikt, Philipp and me: Simon.
 
-    			* Intro project (50s)
-    			Optimal control of a quadrocopter, for instance battery saving,
-			fast, stable flight, ...
-    			Goal: Simulate the quadrocopter for various circumstances
+     * Intro project (50s)
+Optimal control of a quadrocopter, for instance battery saving, fast, stable flight, ...
+Goal: Simulate the quadrocopter for various circumstances
 
-			* Challenges (50s)
-    			correct modelling of the problem
-    			stochastic parameters like wind
-    			limited computational power
-    			it's realtime
-		* Simon soll vortragen
+     * Challenges (50s)
+        * correct modelling of the problem 
+        * stochastic parameters like wind
+        * limited computational power
+        * it's realtime
+
+   * Simon soll vortragen
 
 * Spannende Fragen (evtl. an Betreuer)
-		* Welchen Einfluss haben wir auf die Wahl von x?
-		* Ist die Trajektorie gegeben?
+  * Welchen Einfluss haben wir auf die Wahl von x?
+  * Ist die Trajektorie gegeben?
 
-* Aufgaben:
-	* alle: Paper lesen
-	* Simon: bis Mittwoch zu Vorlesung Elevator Pitch ausarbeiten
+**Aufgaben:**
+* alle: Paper lesen
+* Simon: bis Mittwoch zu Vorlesung Elevator Pitch ausarbeiten
 
-* Nächstes Treffen:
-	* Mi. 15.04. in der Vorlesung
+**Nächstes Treffen:**
+* Mi. 15.04. in der Vorlesung
 
 

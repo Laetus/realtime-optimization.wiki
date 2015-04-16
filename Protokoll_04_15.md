@@ -20,20 +20,22 @@ Protokollant: Annika
 		  (siehe Abschnitt: Aufgaben)
 	
 **Aufgaben:**
-	* Philipp: bis Donnerstag 16.04. soll ein gemeinsamer öffentlicher Kalender
+  * Philipp: bis Donnerstag 16.04. soll ein gemeinsamer öffentlicher Kalender
 	  zur besseren Termin-Absprache gefunden werden
-	* alle: bis zum nächsten Treffen:
-		* jeder Teilnehmer überlegt sich zwei mögliche Ziele für unser
+  * alle: bis zum nächsten Treffen:
+
+    * jeder Teilnehmer überlegt sich zwei mögliche Ziele für unser
 		  Projekt: ein "einfaches" und ein "kompliziertes"
 		  zu den Projektzielen sind die Fragestellungen: Modellierung
 		  und Optimierungsmöglichkeiten zu beachten
-		* jeder Teilnehmer überlegt sich welche Teilaspekte des Projektes
+
+    * jeder Teilnehmer überlegt sich welche Teilaspekte des Projektes
 		  ihn besonders interessieren/wo er sich einbringen will
-	* alle: ins erste Protokoll soll unter dem Punkt "Vorstellungsrunde" noch
+    * alle: ins erste Protokoll soll unter dem Punkt "Vorstellungsrunde" noch
 	  eingetragen werden wie sich jeder vorgestellt hat
-	* Annika?: Protokolle in git hochladen?
+    * Annika?: Protokolle in git hochladen?
 
 **Nächste Treffen:**
-	* Sa. 18.04., 12:00, Skype
-	* Mo. 20.04., 9:00, MI 03.08.061 (Betreuertreffen)
+ * Sa. 18.04., 12:00, Skype
+ * Mo. 20.04., 9:00, MI 03.08.061 Betreuertreffen
 

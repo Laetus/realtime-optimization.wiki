@@ -11,15 +11,15 @@ Teilnehmer:
 
 Protokollant: Annika
 
-Besprochene Themen:
-	Organisatorisches
+**Besprochene Themen:**
+* Organisatorisches
 		* Termin für nächstes Treffen: Samstag 18.04. 12:00 via Skype
 		* Termin für regelmäßige Treffen: Dienstags 10:30 - ?
-	Weitere Themen
+* Weitere Themen
 		* Aufgaben die bis zum nächsten Treffen erledigt werden sollen
 		  (siehe Abschnitt: Aufgaben)
 	
-Aufgaben:
+**Aufgaben:**
 	* Philipp: bis Donnerstag 16.04. soll ein gemeinsamer öffentlicher Kalender
 	  zur besseren Termin-Absprache gefunden werden
 	* alle: bis zum nächsten Treffen:
@@ -33,7 +33,7 @@ Aufgaben:
 	  eingetragen werden wie sich jeder vorgestellt hat
 	* Annika?: Protokolle in git hochladen?
 
-Nächste Treffen:
+**Nächste Treffen:**
 	* Sa. 18.04., 12:00, Skype
 	* Mo. 20.04., 9:00, MI 03.08.061 (Betreuertreffen)
 

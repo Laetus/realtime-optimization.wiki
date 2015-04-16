@@ -25,21 +25,27 @@ Protokollant: Philipp
 
 
  * Benedikt:
-   * ?. Mastersemester (welcher Master ?), Nebenfach: ?
-    * Motivation:
+    * 3. Mastersemester Nebenfach: Maschinenwesen
+    * Motivation: Interesse an Multikoptern, Teamarbeit und Modellierung/Simulation
     * Stärken: 
+       * Programmierung, 
+       * Technische Physik und Roboterdynamik
 
 
  * Simon:
-   * ...
-    *
-    *
+    * 4. Mastersemester, M.Sc, Nebenfach: Robotik/Medizintechnik
+    * Motivation: Interesse an Optimierung und Anwendung auf Maschinen und Modellierung
+    * Stärken: 
+       * Matlab
+       * Grundlagen der Optimierung
 
 
  * Annika:
    * 2. Mastersemester (Mathmatik)
     * Motivation: Interesse an Optimierung, "echtes" Problem lösen
-    * Stärken: Organisation, Theorie
+    * Stärken: 
+       * Organisation 
+       * Theorie
 
 * General Setup:
  zu benuzende Programme:

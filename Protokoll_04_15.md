@@ -16,7 +16,7 @@ Protokollant: Annika
   * Termin für nächstes Treffen: Samstag 18.04. 12:00 via Skype
   * Termin für regelmäßige Treffen: Dienstags 10:30 - ?
 * Weitere Themen
-		* Aufgaben die bis zum nächsten Treffen erledigt werden sollen
+  * Aufgaben die bis zum nächsten Treffen erledigt werden sollen
 		  (siehe Abschnitt: Aufgaben)
 	
 **Aufgaben:**

@@ -177,6 +177,7 @@ Anschließend kann die Datei gestaged werden und wenn alle Konflikte gelöst sin
 	Document1.tex
 
 **Branches**
+
 Ein weiters nützliches Feature von SCM ist die Möglichkeit Software zu branchen. D.h. verschiedene Softwarestände zu verwalten. Es gibt immer einen Branch, welcher Masterbranch genannt wird. Möchte man nun ein neues Feature implementieren, so erstellt man dafür einen neuen Branch
 
     git branch someFeature

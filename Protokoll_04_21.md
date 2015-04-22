@@ -7,9 +7,9 @@ Protokollant: Benedikt
 
 **Besprochene Themen:**
 
- * Getaner Arbeit der letzten Woche der einzelnen Gruppenmitglieder
- * Verbesserung und Ausarbeitung der Milestones
- * Präsentation des Quadrocoptermodells 
+ * Besprechung der getaner Arbeit, der letzten Woche der einzelnen Gruppenmitglieder
+ * Verbesserung und Ausarbeitung der Milestones sowie deren Subtasks
+ * Präsentation des Quadrocoptermodells
  * Einweisung in Git unter Windows
 
 **Aufgaben:**

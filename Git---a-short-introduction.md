@@ -176,3 +176,15 @@ Anschließend kann die Datei gestaged werden und wenn alle Konflikte gelöst sin
     Conflicts:
 	Document1.tex
 
+**Branches**
+Ein weiters nützliches Feature von SCM ist die Möglichkeit Software zu branchen. D.h. verschiedene Softwarestände zu verwalten. Es gibt immer einen Branch, welcher Masterbranch genannt wird. Möchte man nun ein neues Feature implementieren, so erstellt man dafür einen neuen Branch
+
+    git branch someFeature
+Dieser Befehl erzeugt einen Branch mit dem Namen someFeature. Dieser ist zunächst mit dem Master identisch. Die Arbeit an diesem Feature wird nun wie oben beschreiben in diesen Branch commited. Ist die Implementierung des Features abgeschlossen, kann man nun die Änderungen wieder mit
+
+    git merge someFeature
+in den Masterbranch wechseln. Möchte man von einem Branch zu einem anderen wechseln so benutzt man
+
+    git checkout nameOfBranch
+Git setzt dann die Dateien im Repo auf den entsprechenden Stand. 
+

@@ -5,13 +5,13 @@ Teilnehmer: Annika, Simon, Benedikt, Philipp
 
 Protokollant: Benedikt
 
-** Besprochene Themen:
-* Getaner Arbeit der letzten Woche der einzelnen Gruppenmitglieder
-* Verbesserung und Ausarbeitung der Milestones
-* Präsentation des Quadrocoptermodells 
-* Einweisung in Git unter Windows
-Aufgaben: 
-* ?Verantwortlicher?: Mail an Betreuer wegen Drucken des Posters für Vorlesung und midterm presentation (Zeit?, Ergebnisse zeigen?)
-* Alle: Recherche für passende Softwareumgebung zur Implementierung des Quadrocoptermodells Optimierung. Anforderungen Softwareumgebung muss möglichst einfach zu erlernen sein. Realtime fähig und viele Algorithmen unterstützten: Schlüsselwörter: Mehrfachschießverfahren, SQP, etc.
-* Benedikt: Aktualisierung des Schedule Plan mit den ausgearbeiteten Milestones und schicken jenen als PDF an Herrn Albrecht. 
+**Besprochene Themen:**
+ * Getaner Arbeit der letzten Woche der einzelnen Gruppenmitglieder
+ * Verbesserung und Ausarbeitung der Milestones
+ * Präsentation des Quadrocoptermodells 
+ * Einweisung in Git unter Windows
+**Aufgaben:**
+ * ?Verantwortlicher?: Mail an Betreuer wegen Drucken des Posters für Vorlesung und midterm presentation (Zeit?,  Ergebnisse zeigen?)
+ * Alle: Recherche für passende Softwareumgebung zur Implementierung des Quadrocoptermodells Optimierung. Anforderungen Softwareumgebung muss möglichst einfach zu erlernen sein. Realtime fähig und viele Algorithmen unterstützten: Schlüsselwörter: Mehrfachschießverfahren, SQP, etc.
+ * Benedikt: Aktualisierung des Schedule Plan mit den ausgearbeiteten Milestones und schicken jenen als PDF an Herrn Albrecht. 
 	

@@ -1,4 +1,4 @@
-**Datum: 25.04.15 Zeit: 11:15 -   **
+**Datum: 25.04.15 Zeit: 11:15 - 11:51   **
 
 **Teilnehmer:**
 

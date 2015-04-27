@@ -1,13 +1,14 @@
 
-Date		Hours spend	for what?
-
-14.04.		1		erstes Meeting
-15.04		0.25		Besprechung nach Vorlesung
-16.04		1.25		Einrichten Wiki in Github, Suche nach Kalender, Github SCM, Wiki ist für unsere Zwecke gut geeignet, Ticketing ist eher schlecht
-18.04		1.5		Meeting in skype
-20.04		1		Betreuermeeting
-20.04		2.5		Einführung in Git vorbereiten und aufschreiben, Abstracts lesen
-20.04		1		Inkscape und Scribus Videos anschauen, Inkscape gut, Scribus naja
-22.04		3		Treffen für Projektplanung
-24.04		3		Besprechung Poster und Booth
-25.04		5		Meeting Software und Inkscape für Poster
+| Date        | Hours spend  | for what?  |
+| ----------- |------------- | ----- |
+| 14.04   | 1    | erstes Meeting |
+| 15.04	  | 0.25 | Besprechung nach Vorlesung |
+| 16.04   | 1.25 | Einrichten Wiki in Github, Suche nach Kalender, Github SCM, Wiki ist für unsere Zwecke gut geeignet, Ticketing ist eher schlecht|
+| 18.04   | 1.5  | Meeting in skype |
+| 20.04   | 1    | Betreuermeeting |
+| 20.04   | 2.5  | Einführung in Git vorbereiten und aufschreiben, Abstracts lesen |
+| 20.04   | 1    | Inkscape und Scribus Videos anschauen, Inkscape gut, Scribus naja|
+| 22.04	  | 3    | Treffen für Projektplanung|
+| 24.04   | 3    | Besprechung Poster und Booth |
+| 25.04	  | 5    | Meeting Software und Inkscape für Poster, Erstellung einer ersten Skizze |
+| 27.04   | 1    | Betreuertreffen und Zeitsheet in ein funktionierendes System übertragen |

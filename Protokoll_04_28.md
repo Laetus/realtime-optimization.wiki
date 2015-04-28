@@ -1,23 +1,17 @@
-Protokoll 6
-
 Datum: 28.04.15
 Zeit: 10:30 - 13:00
 
-Teilnehmer:
-	Annika
-	Simon
-	Benedikt
-	Philipp
+Teilnehmer: Annika Simon Benedikt Philipp
 
 Protokollant: Benedikt
 
-*Besprochene Themen:*
+* Besprochene Themen:
 	* Getaner Arbeit der letzten Woche der einzelnen Gruppenmitglieder
 	* Zu Ordnung der Verantwortlichkeit für die Aufgaben für den Stand 
 	* Design des Posters
 	*
-*Aufgaben:*
-	*Stand*
+* Aufgaben:
+	* Stand 
 		* Mail an Betreuer (Annika)
 		* 2 - 4 Tischtennisschläger (Philipp)
 		* Tischtennisbälle (Philipp)

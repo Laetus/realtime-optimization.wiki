@@ -68,4 +68,4 @@ Besprochene Themen:
 	* Welche Meilensteine sind wirklich notwendig
 
 Nächstes Treffen:
-* Di, 20.4., 10:30 MI-Bibliothek
+* Di, 21.4., 10:30 MI-Bibliothek

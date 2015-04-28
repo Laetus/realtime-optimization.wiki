@@ -1,4 +1,4 @@
-Für die Schreibrechte in Git und ins Wiki schreibt mir bitte eine Mail mit eurem Github Usernamen.
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 Für den Kalender bitte eine Mail mit eurer Google Adresse oder unter
 

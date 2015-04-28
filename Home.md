@@ -1,3 +1,4 @@
+Hilfe für Wikimarkup:
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 Für den Kalender bitte eine Mail mit eurer Google Adresse oder unter

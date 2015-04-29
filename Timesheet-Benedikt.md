@@ -1,13 +1,14 @@
 | Date        | Hours spend  | for what?  |
 | ----------- |------------- | ----- |
-| 14.04   | 1    | erstes Meeting |
+| 14.04   | 1    | erstes Meeting: Besprechung Organisatorisches |
 | 15.04	  | 0.25 | Besprechung nach Vorlesung |
-| 16.04   | 1.25 | Einrichten Wiki in Github, Suche nach Kalender, Github SCM, Wiki ist für unsere Zwecke gut geeignet, Ticketing ist eher schlecht|
+| 16.04	  | 1 | Mögliche und private Ziele definieren, Interessen erkunden, Brainstorming für Posterideen |
 | 18.04   | 1.5  | Meeting in skype |
+| 19.04   | 2  | Präsentation der ODE Gleichungen eines Quadrocoptermodells vorbereiten |
 | 20.04   | 1    | Betreuermeeting |
-| 20.04   | 2.5  | Einführung in Git vorbereiten und aufschreiben, Abstracts lesen |
-| 20.04   | 1    | Inkscape und Scribus Videos anschauen, Inkscape gut, Scribus naja|
-| 22.04	  | 3    | Treffen für Projektplanung|
-| 24.04   | 3    | Besprechung Poster und Booth |
-| 25.04	  | 5    | Meeting Software und Inkscape für Poster, Erstellung einer ersten Skizze |
-| 27.04   | 1    | Betreuertreffen und Zeitsheet in ein funktionierendes System übertragen |
+| 21.04   | 2.5    | zweites Meeting: Besprechung des Posterkonzepts, Präsentation des Quadrocoptermodells|
+| 24.04   | 4    | Paper diehl2002 lesen und Einarbeitung in die Dissertation |
+| 25.04	  | 2    | Meeting in skype |
+| 26.04	  | 2    | Ausarbeitung des SQP - Verfahren mit multiple shooting Algorithmus  |
+| 27.04   | 1    | Betreuermeeting |
+| 28.04   | 2.5    | drittes Meeting: Poster - Analyse, des in der Vorlesung vorgestellten, Matlabcodes  |

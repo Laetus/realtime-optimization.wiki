@@ -12,3 +12,4 @@
 | 26.04	  | 2    | Ausarbeitung des SQP - Verfahren mit multiple shooting Algorithmus  |
 | 27.04   | 1    | Betreuermeeting |
 | 28.04   | 2.5    | drittes Meeting: Poster - Analyse, des in der Vorlesung vorgestellten, Matlabcodes  |
+| 29.04   | 4    | Latex - Template für Algorithmus erstellen, Einarbeitung und Kommentieren in den bereitgestellten Matlab - Code  |

@@ -1,5 +1,27 @@
 | Date        | Hours spend  | for what?  |
+| ----------- |------------- | ----- |
 | 16.04. | 1:15 | Organisatorisches/Einarbeitung zu Fallstudien |
-|  |  |  |
-
-|  |  |  |
+|  | 0:20 | Fallstudien Material lesen |
+| 17.04. | 2:00 | Fallstudien einlesen |
+| 18.04. | 1:00 | Abstracts lesen |
+|  | 1:20 | Skype-Konferenz |
+|  | 0:45 | Protokoll schreiben |
+|  | 0:20 | Einarbeitung GitHub / Protokolle hochlsden |
+| 20.04. | 1:00 | Treffen mit Betreuer |
+|  | 0:30 | Paper lesen |
+| 21.04. | 3:00 | Gruppentreffen |
+| 22.04. | 1:00 | Brainstorming/Ideensammlung für Poster |
+|  | 2:00 | Einarbeitung + Pflege Excel-Sheet |
+| 23.04 | 0:40 | Pflege Excel-Sheet |
+| 24.04. | 0:20 | Informationen zu Progerammiersprachen sammeln |
+|  | 3:00 | Poster designen |
+|  | 0:30 | Einarbeitung in Inkskape |
+| 25.05. | 0:20 | Protokoll schreiben |
+|  | 0:40 | Skype-Konferenz |
+|  | 3:00 | Poster in Inkscape erstellen |
+| 26.04. | 0:30 | Pflege Excel-Sheet |
+| 27.04. | 1:00 | Treffen mit Betreuer |
+|  | 1:00 | weitere Ideen für Poster sammeln |
+| 28.04. | 3:00 | Gruppentreffen |
+|  | 2:00 | Poster in Inkscape bearbeiten |
+| 29.04. | 0:20 | Workload in Github eintragen |

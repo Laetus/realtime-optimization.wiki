@@ -13,3 +13,4 @@
 | 27.04   | 1    | Betreuermeeting |
 | 28.04   | 2.5    | drittes Meeting: Poster - Analyse, des in der Vorlesung vorgestellten, Matlabcodes  |
 | 29.04   | 4    | Realtime Ansatz verstehen, Latex - Template für Algorithmus erstellen, Einarbeitung und Kommentieren in den bereitgestellten Matlab - Code  |
+| 30.04   | 3    | Einarbeitung in MATLAB - Klassenstruktur und Erstellen von Templates für Klassen und eines Unit Tests  |

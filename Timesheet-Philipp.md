@@ -13,4 +13,4 @@
 | 25.04	  | 5    | Meeting Software und Inkscape für Poster, Erstellung einer ersten Skizze |
 | 27.04   | 1    | Betreuertreffen und Zeitsheet in ein funktionierendes System übertragen |
 | 28.04   | 4.75 | Besprechung und Arbeit an Poster |
-| 29.04   | 5    | Arbeit an Poster |
+| 29.04   | 6    | Arbeit an Poster |

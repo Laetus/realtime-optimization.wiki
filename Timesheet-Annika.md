@@ -25,3 +25,4 @@
 | 28.04. | 3:00 | Gruppentreffen |
 |  | 2:00 | Poster in Inkscape bearbeiten |
 | 29.04. | 0:20 | Workload in Github eintragen |
+|  | 4:00 | Poster für erste Abgabe fertig machen|

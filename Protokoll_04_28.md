@@ -29,5 +29,5 @@ Protokollant: Benedikt
 		* Normaler Tisch für Quadrocopter (Mail)
 		* Bildschirm (Mail)
 
-Nächstes Treffen: Di, 02.05., 11:00 Uhr Skype Meeting
+Nächstes Treffen: Sa, 02.05., 11:00 Uhr Skype Meeting
 	

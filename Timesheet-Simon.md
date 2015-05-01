@@ -1,2 +1,18 @@
 | Date        | Hours spend  | for what?  |
 | ----------- |------------- | ----- |
+| 14.4.   | 1    | erstes Meeting: Besprechung Organisatorisches |
+| 15.4.   | 0.25 | Besprechung nach Vorlesung |
+| 18.4.	  | 1.5  | Skypekonverenz mit dem Team |
+| 19.4.   | 2    | Diehlpaper gelesen und zusammengefasst |
+| 20.4.	  | 0.25 | Besprechung Posterdisign |
+|         | 0.25 | Protokoll schreiben |
+| 21.4.	  | 2 	 | Teamtreffen MI-Bibliothek |
+|         | 1.5  | Internetrecherche über vorhandene Optimierungsalgorithmen in verschiedenen Programmiersprachen |
+| 22.4.	  | 0.25 | Besprechung nach der Vorlesung |
+|         | 0.5  | Diehlausarbeitung den Punkt Multiple Shooting und Open Horizon gelesen |
+| 25.4.	  | 1    | Skypekonverenz mit dem Team. Ergebnisse der Recherche über die Programmiersprache ausgetauscht und Poster besprochen |
+| 27.4.	  | 2    | Matlabcode gelesen und kommentiert |
+|         | 0.25 | Protokoll schreiben |
+| 28.4.	  | 2.5	 | Teamtreffen MI-Bibliothek |
+|         | 1    | Matlabcode kommentiert |
+| 29.4.   | 0.25 | Besprechung nach der Vorlesung |

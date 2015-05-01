@@ -12,10 +12,10 @@ Besprochene Themen:
 	* Zeitplan soll von jedem einsichtig sein wegs Stundenprüfung
 	* Gleiche Zeitverteilung
 	* Abweichungen vom Projektplan sofort anpassen
-	* Protokolle online verfügbar (git)
+	* Protokolle online verfügbar (Github Wiki)
 
 * Poster
-	* Disign vorgestellt
+	* Design vorgestellt
 	* Testposter druckenlassen um Farb- und Schriftqualität zu prüfen
 	* Probleme klären:
 		* Hintergrund?

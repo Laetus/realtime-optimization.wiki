@@ -14,3 +14,5 @@
 | 27.04   | 1    | Betreuertreffen und Zeitsheet in ein funktionierendes System übertragen |
 | 28.04   | 4.75 | Besprechung und Arbeit an Poster |
 | 29.04   | 6    | Arbeit an Poster |
+| 01.05   | 3    | Simulink Videos anschauen, Beispiel aus Vorlesung modifizieren |
+| 02.05   | 2.5  | Simulink Quattrocopterbeispiel zum Laufen bringen, was leider nicht so gut geklappt hat |

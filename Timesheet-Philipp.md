@@ -16,3 +16,5 @@
 | 29.04   | 6    | Arbeit an Poster |
 | 01.05   | 3    | Simulink Videos anschauen, Beispiel aus Vorlesung modifizieren |
 | 02.05   | 2.5  | Simulink Quattrocopterbeispiel zum Laufen bringen, was leider nicht so gut geklappt hat |
+| 04.05   | 1.5  | Quattrocopterbeispiel läuft jetzt auch bei mir, Zusammenfassung von Bene und Simon lesen |
+| 05.05   | 5.75 | Team Meeting, Feedback ins Poster einarbeiten, Grenzenlose Freude im Umgang mit Inkscape>Export und Inkscape>Print |

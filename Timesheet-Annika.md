@@ -26,3 +26,9 @@
 |  | 2:00 | Poster in Inkscape bearbeiten |
 | 29.04. | 0:20 | Workload in Github eintragen |
 |  | 4:00 | Poster für erste Abgabe fertig machen|
+| 02.05. | 0:10 | weitere Einarbeitung ins Quadcoptermodell |
+| 04.05. | 1:00 | Poster weiter bearbeiten |
+| 05.05. | 2:30 | Gruppentreffen |
+|  | 0:30 | Poster weiter bearbeiten |
+| 06.05. | 0:30 | Treffen mit Betreuer, Feedback Poster |
+|  | 2:00 | Poster fertigstellen | 

@@ -17,5 +17,5 @@
 |         | 1    | Matlabcode kommentiert |
 | 29.4.   | 0.25 | Besprechung nach der Vorlesung |
 |  3.5.   | 1.5  | LaTeX installiert und begonnen Algorithmus aus dem Paper zu schreiben |
-|  4.5.   | 0.5  | Videos für den Stand gesucht und Nachricht an die Besitzer wegen Nutzungsrechten gefragt |
+|  4.5.   | 0.5  | Videos für den Stand gesucht und Nachricht an die Besitzer wegen Nutzungsrechten gesendet |
 |  7.5.   | 4    | Realtime-Algorithmus aus dem Paper zusammen gefasst. Paper über Riccati Recursion gelesen |

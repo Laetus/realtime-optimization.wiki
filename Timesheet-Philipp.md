@@ -19,3 +19,4 @@
 | 04.05   | 1.5  | Quattrocopterbeispiel läuft jetzt auch bei mir, Zusammenfassung von Bene und Simon lesen |
 | 05.05   | 5.75 | Team Meeting, Feedback ins Poster einarbeiten, Grenzenlose Freude im Umgang mit Inkscape>Export und Inkscape>Print |
 | 06.05   | 1.75 | Betreuerfeedback Poster und Anpassung |
+| 09.05   | 3    | Anpassung Visualisierung an unsere Bedürfnisse |

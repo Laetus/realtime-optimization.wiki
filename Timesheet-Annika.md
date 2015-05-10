@@ -31,4 +31,7 @@
 | 05.05. | 2:30 | Gruppentreffen |
 |  | 0:30 | Poster weiter bearbeiten |
 | 06.05. | 0:30 | Treffen mit Betreuer, Feedback Poster |
-|  | 2:00 | Poster fertigstellen | 
+|  | 2:00 | Poster fertigstellen |
+| 07.05. | 0:10 | Pflege Excelblatt, Mail an Betreuer |
+| 08.05. | 3:00 | Einarbeitung Modellverifizierung |
+| 10.05. | 1:00 | Einlesen theoretisches Modell, Verifizierung |

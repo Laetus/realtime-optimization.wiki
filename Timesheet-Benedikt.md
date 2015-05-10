@@ -15,3 +15,7 @@
 | 29.04   | 4    | Realtime Ansatz verstehen, Latex - Template für Algorithmus erstellen, Einarbeitung und Kommentieren in den bereitgestellten Matlab - Code  |
 | 30.04   | 3    | Einarbeitung in MATLAB - Klassenstruktur und Erstellen von Templates für Klassen und eines Unit Tests  |
 | 01.05   | 6    | Erweiterung der Dokumentation des Quadrocoptermodells und Erstellen der ersten abstrakten Klassen für MATLAB Projekt   |
+| 02.05   | 2    | Erweiterung des Quadrocoptermodells in MATLAB  |
+| 06.05   | 10    | Berechnen der Jacobi und Hesse - Matrizen in MAPLE und implementieren in MATLAB  |
+| 07.05   | 5    | Berechnen der Jacobi und Hesse - Matrizen in MAPLE und implementieren in MATLAB  |
+| 08.05   | 5    | Berechnen der Jacobi und Hesse - Matrizen in MAPLE und implementieren in MATLAB  |

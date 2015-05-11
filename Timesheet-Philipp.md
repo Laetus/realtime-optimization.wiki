@@ -20,3 +20,7 @@
 | 05.05   | 5.75 | Team Meeting, Feedback ins Poster einarbeiten, Grenzenlose Freude im Umgang mit Inkscape>Export und Inkscape>Print |
 | 06.05   | 1.75 | Betreuerfeedback Poster und Anpassung |
 | 09.05   | 3    | Anpassung Visualisierung an unsere Bedürfnisse |
+| 11.05   | 2.5  | Besprechung Sebastian, Codeerklärung von Bene, Erstellen eines Modellgerüsts |
+
+
+Summe : 51,25 Stand 11.5

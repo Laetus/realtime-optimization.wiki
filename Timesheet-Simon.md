@@ -2,6 +2,7 @@
 | ----------- |------------- | ----- |
 | 14.4.   | 1    | erstes Meeting: Besprechung Organisatorisches |
 | 15.4.   | 0.25 | Besprechung nach Vorlesung |
+| 17.4.   | 1.5  | Internetrecherche um sich mit dem Thema vertraut zu machen |
 | 18.4.	  | 1.5  | Skypekonverenz mit dem Team |
 | 19.4.   | 2    | Diehlpaper gelesen und zusammengefasst |
 | 20.4.	  | 0.25 | Besprechung Posterdisign |

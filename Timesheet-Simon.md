@@ -19,6 +19,6 @@
 | 29.4.   | 0.25 | Besprechung nach der Vorlesung |
 |  3.5.   | 1.5  | LaTeX installiert und begonnen Algorithmus aus dem Paper zu schreiben |
 |  4.5.   | 0.5  | Videos für den Stand gesucht und Nachricht an die Besitzer wegen Nutzungsrechten gesendet |
-|  7.5.   | 4    | Realtime-Algorithmus aus dem Paper zusammen gefasst. Paper über Riccati Recursion gelesen |
+|  7.5.   | 5    | Realtime-Algorithmus aus dem Paper zusammen gefasst. Paper über Riccati Recursion gelesen |
 | 10.5.   | 2    | Paper angepasst. Algorithmus korrigiert |
-| 12.5.   | 4    | Teamtreffen, Pseudo-Algorithmus verfasst, Riccati-Recursion auf das Optimierungsproblem angepasst |
+| 12.5.   | 6    | Teamtreffen, Pseudo-Algorithmus verfasst, Riccati-Recursion auf das Optimierungsproblem angepasst |

@@ -21,6 +21,6 @@
 | 06.05   | 1.75 | Betreuerfeedback Poster und Anpassung |
 | 09.05   | 3    | Anpassung Visualisierung an unsere Bedürfnisse |
 | 11.05   | 2.5  | Besprechung Sebastian, Codeerklärung von Bene, Erstellen eines Modellgerüsts |
+| 12.05   | 3.5  | Team Meeting, Codearchitektur diskutieren > Klassendiagramm |
 
-
-Summe : 51,25 Stand 11.5
+Summe : 54,75 Stand 12.5

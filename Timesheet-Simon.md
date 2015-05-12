@@ -10,9 +10,9 @@
 | 21.4.	  | 2 	 | Teamtreffen MI-Bibliothek |
 |         | 1.5  | Internetrecherche über vorhandene Optimierungsalgorithmen in verschiedenen Programmiersprachen |
 | 22.4.	  | 0.25 | Besprechung nach der Vorlesung |
-|         | 0.5  | Diehlausarbeitung den Punkt Multiple Shooting und Open Horizon gelesen |
+|         | 1    | Diehlausarbeitung den Punkt Multiple Shooting und Open Horizon gelesen und kurz zusammengefasst |
 | 25.4.	  | 1    | Skypekonverenz mit dem Team. Ergebnisse der Recherche über die Programmiersprache ausgetauscht und Poster besprochen |
-| 27.4.	  | 2    | Matlabcode gelesen und kommentiert |
+| 27.4.	  | 2.5  | Matlabcode gelesen und kommentiert |
 |         | 0.25 | Protokoll schreiben |
 | 28.4.	  | 2.5	 | Teamtreffen MI-Bibliothek |
 |         | 1    | Matlabcode kommentiert |

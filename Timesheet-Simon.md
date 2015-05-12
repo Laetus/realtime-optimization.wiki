@@ -22,3 +22,4 @@
 |  7.5.   | 5    | Realtime-Algorithmus aus dem Paper zusammen gefasst. Paper über Riccati Recursion gelesen |
 | 10.5.   | 2    | Paper angepasst. Algorithmus korrigiert |
 | 12.5.   | 6    | Teamtreffen, Pseudo-Algorithmus verfasst, Riccati-Recursion auf das Optimierungsproblem angepasst |
+| Gesamt Zeit: | 34.5  |  |

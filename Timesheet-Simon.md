@@ -24,4 +24,6 @@
 | 12.5.   | 6    | Teamtreffen, Pseudo-Algorithmus verfasst, Riccati-Recursion auf das Optimierungsproblem angepasst |
 | 13.5.   | 1    | Besprechung mit Sebastian |
 |         | 1    | Matrizenberechnung |
-| Gesamt Zeit: | 36.5  |  |
+|         | 0.25 | Kurze Besprechung mit Benedigt nach der Vorlesung |
+|         | 4    | Riccati Recursion angepasst und Beispiel für Pseudo-Algorithmus geschrieben |
+| Gesamt Zeit: | 40.75  |  |

@@ -22,5 +22,8 @@
 | 09.05   | 3    | Anpassung Visualisierung an unsere Bedürfnisse |
 | 11.05   | 2.5  | Besprechung Sebastian, Codeerklärung von Bene, Erstellen eines Modellgerüsts |
 | 12.05   | 3.5  | Team Meeting, Codearchitektur diskutieren > Klassendiagramm |
+| 13.05   | 1.5  | Implementierung von testDotD und testDotDD war etwas schwierig, da dot und dotD noch nicht fertig, |
+| 14.05   | 2.5  | kurzes Debuggen von testDot* und Refactoring des Quellcodes (warum muss gefühlt jede Klasse state und contr kennen?), Stand jetzt soweit, dass Bene und ich morgen darüber diskutieren können |
 
-Summe : 54,75 Stand 12.5
+
+Summe : 58,75 Stand 14.5

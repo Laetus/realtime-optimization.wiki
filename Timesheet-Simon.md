@@ -26,4 +26,6 @@
 |         | 1    | Matrizenberechnung |
 |         | 0.25 | Kurze Besprechung mit Benedigt nach der Vorlesung |
 |         | 4    | Riccati Recursion angepasst und Beispiel für Pseudo-Algorithmus geschrieben |
-| Gesamt Zeit: | 40.75  |  |
+| 14.5.   | 4    | Beispiel ausformuliert und in LaTeX verfasst |
+| 15.5.   | 2.5  | Beispiel verfasst |
+| Gesamt Zeit: | 47.25  |  |

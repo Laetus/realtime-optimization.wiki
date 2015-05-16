@@ -19,3 +19,11 @@
 | 06.05   | 10    | Berechnen der Jacobi und Hesse - Matrizen in MAPLE und implementieren in MATLAB  |
 | 07.05   | 5    | Berechnen der Jacobi und Hesse - Matrizen in MAPLE und implementieren in MATLAB  |
 | 08.05   | 5    | Berechnen der Jacobi und Hesse - Matrizen in MAPLE und implementieren in MATLAB  |
+| 10.05   | 2    | Automatisierung zur Berechnung der Jacobi und Hesse in MAPLE   |
+| 11.06   | 4    | Automatisierung zur Berechnung der Jacobi und Hesse in MAPLE   |
+| 12.06   | 4    | Treffen |
+| 13.06   | 2    | Fehlerbehebung in der Automatisierung |
+| 15.06   | 2    | Code aufräumen und Ableitungen testen|
+| 16.06   | 2    | Fehlerbehebung in der state Variable|
+
+

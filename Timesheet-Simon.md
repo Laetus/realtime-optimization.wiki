@@ -28,4 +28,5 @@
 |         | 4    | Riccati Recursion angepasst und Beispiel für Pseudo-Algorithmus geschrieben |
 | 14.5.   | 4    | Beispiel ausformuliert und in LaTeX verfasst |
 | 15.5.   | 2.5  | Beispiel verfasst |
-| Gesamt Zeit: | 47.25  |  |
+| 17.5.   | 2    | YouTube Nutzerbedingungen und Präzedenzfälle gelesen und an Sebastian geschickt |
+| Gesamt Zeit: | 49.25  |  |

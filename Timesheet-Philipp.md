@@ -26,6 +26,8 @@
 | 14.05   | 2.5  | kurzes Debuggen von testDot* und Refactoring des Quellcodes (warum muss gefühlt jede Klasse state und contr kennen?), Stand jetzt soweit, dass Bene und ich morgen darüber diskutieren können |
 | 15.05   | 4    | Erstellung unserer Klassen und architecture und Anpassung von Klassennamen mit Bene, Anpassen der num. Diff an neue Architectur und Umschreiben, so dass es nur noch 1 Implementierung in TestEnv gibt |
 | 16.05   | 6    | Debugging Debugging und zur Abwechslung Debugging mit Bene Ergebnis: 1.ana_Diff - num_Diff < 1e-8 2. Objektorientiert Programmieren in MATLAB macht nicht immer Spaß |
+| 18.05   | 3    | Treffen mit Sebastian, Debuggen, Skript zum Laufen bringen |
 
 
-Summe : 68,75 Stand 16.5
+
+Summe : 71,75 Stand 16.5

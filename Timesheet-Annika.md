@@ -36,10 +36,10 @@
 | 08.05. | 3:00 | Einarbeitung Modellverifizierung |
 | 10.05. | 1:00 | Einlesen theoretisches Modell, Verifizierung |
 | 11.05. | 0:30 | Treffen mit Betreuer |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| Stunden gesamt: | 55 |
+|  | 1:20 | Einarbeitung Modell |
+| 12.05. | 3:00 | Treffen, Einarbeitung Modell |
+|13.05.  | 1:30 | Einarbeitung Modell |
+| 14.05. | 4:00 | Einarbeitung Modell |
+| 15.05. | 2:30 | Einarbeitung Modell |
+| 18.05. | 2:30 | Treffen mit Betreuer, Maple Ableitungen Code durchgehen |
+| Stunden gesamt: | 70 |

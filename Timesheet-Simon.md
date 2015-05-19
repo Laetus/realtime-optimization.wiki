@@ -29,4 +29,6 @@
 | 14.5.   | 4    | Beispiel ausformuliert und in LaTeX verfasst |
 | 15.5.   | 2.5  | Beispiel verfasst |
 | 17.5.   | 2    | YouTube Nutzerbedingungen und Präzedenzfälle gelesen und an Sebastian geschickt |
-| Gesamt Zeit: | 49.25  |  |
+| 18.5.   | 1    | Besprechung mit Sebastian |
+|         | 2    | Problemstellung mit Benedigt besprochen, Programm nach Fehlern durchsucht |
+| Gesamt Zeit: | 52.25  |  |

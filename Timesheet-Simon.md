@@ -31,4 +31,7 @@
 | 17.5.   | 2    | YouTube Nutzerbedingungen und Präzedenzfälle gelesen und an Sebastian geschickt |
 | 18.5.   | 1    | Besprechung mit Sebastian |
 |         | 2    | Problemstellung mit Benedigt besprochen, Programm nach Fehlern durchsucht |
-| Gesamt Zeit: | 52.25  |  |
+| 19.5.   | 5    | Skript erstellt und mit Philipp SQP-Solver und Präsentation besprochen |
+| 20.5.   | 5    | Vorläufigen Matlab-Algorithmus erstellt |
+| 22.5.   | 2    | Präsentation mit Philipp vorbereitet
+| Gesamt Zeit: | 64.25  |  |

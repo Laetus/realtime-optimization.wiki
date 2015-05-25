@@ -33,4 +33,4 @@
 | 23.05   | 3.5  | Restliche Tests schreiben und versuchen MATLAB auf Server zu installieren | 
 | 25.05   | 1.5  | Tikz Skizzen |
 
-Summe :  Stand 25.05
+Summe 89 :  Stand 25.05

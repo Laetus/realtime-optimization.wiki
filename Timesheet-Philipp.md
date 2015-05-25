@@ -31,5 +31,6 @@
 | 20.05   | 1    | Irgenwelche Fehler mit Bene suchen |
 | 22.05   | 3    | Folien mit Simon entwerfen und texen |
 | 23.05   | 3.5  | Restliche Tests schreiben und versuchen MATLAB auf Server zu installieren | 
+| 25.05   | 1.5  | Tikz Skizzen |
 
-Summe : 87.5 Stand 19.5
+Summe :  Stand 25.05

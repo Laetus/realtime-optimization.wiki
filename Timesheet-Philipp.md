@@ -32,5 +32,6 @@
 | 22.05   | 3    | Folien mit Simon entwerfen und texen |
 | 23.05   | 3.5  | Restliche Tests schreiben und versuchen MATLAB auf Server zu installieren | 
 | 25.05   | 1.5  | Tikz Skizzen |
+| 26.05   | 6    | Teammeeting, Vortrag |
 
-Summe 89 :  Stand 25.05
+Summe 95 :  Stand 26.05

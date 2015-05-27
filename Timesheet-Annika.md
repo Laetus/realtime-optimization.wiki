@@ -1,45 +1,52 @@
 | Date        | Hours spend  | for what?  |
 | ----------- |------------- | ----- |
 | 16.04. | 1:15 | Organisatorisches/Einarbeitung zu Fallstudien |
-|  | 0:20 | Fallstudien Material lesen |
+|        | 0:20 | Fallstudien Material lesen |
 | 17.04. | 2:00 | Fallstudien einlesen |
 | 18.04. | 1:00 | Abstracts lesen |
-|  | 1:20 | Skype-Konferenz |
-|  | 0:45 | Protokoll schreiben |
-|  | 0:20 | Einarbeitung GitHub / Protokolle hochlsden |
+|        | 1:20 | Skype-Konferenz |
+|        | 0:45 | Protokoll schreiben |
+|        | 0:20 | Einarbeitung GitHub / Protokolle hochlsden |
 | 20.04. | 1:00 | Treffen mit Betreuer |
-|  | 0:30 | Paper lesen |
+|        | 0:30 | Paper lesen |
 | 21.04. | 3:00 | Gruppentreffen |
 | 22.04. | 1:00 | Brainstorming/Ideensammlung für Poster |
-|  | 2:00 | Einarbeitung + Pflege Excel-Sheet |
-| 23.04 | 0:40 | Pflege Excel-Sheet |
+|        | 2:00 | Einarbeitung + Pflege Excel-Sheet |
+| 23.04. | 0:40 | Pflege Excel-Sheet |
 | 24.04. | 0:20 | Informationen zu Progerammiersprachen sammeln |
-|  | 3:00 | Poster designen |
-|  | 0:30 | Einarbeitung in Inkskape |
+|        | 3:00 | Poster designen |
+|        | 0:30 | Einarbeitung in Inkskape |
 | 25.05. | 0:20 | Protokoll schreiben |
-|  | 0:40 | Skype-Konferenz |
-|  | 3:00 | Poster in Inkscape erstellen |
+|        | 0:40 | Skype-Konferenz |
+|        | 3:00 | Poster in Inkscape erstellen |
 | 26.04. | 0:30 | Pflege Excel-Sheet |
 | 27.04. | 1:00 | Treffen mit Betreuer |
-|  | 1:00 | weitere Ideen für Poster sammeln |
+|        | 1:00 | weitere Ideen für Poster sammeln |
 | 28.04. | 3:00 | Gruppentreffen |
-|  | 2:00 | Poster in Inkscape bearbeiten |
+|        | 2:00 | Poster in Inkscape bearbeiten |
 | 29.04. | 0:20 | Workload in Github eintragen |
-|  | 4:00 | Poster für erste Abgabe fertig machen|
+|        | 4:00 | Poster für erste Abgabe fertig machen|
 | 02.05. | 0:10 | weitere Einarbeitung ins Quadcoptermodell |
 | 04.05. | 1:00 | Poster weiter bearbeiten |
 | 05.05. | 2:30 | Gruppentreffen |
-|  | 0:30 | Poster weiter bearbeiten |
+|        | 0:30 | Poster weiter bearbeiten |
 | 06.05. | 0:30 | Treffen mit Betreuer, Feedback Poster |
-|  | 2:00 | Poster fertigstellen |
+|        | 2:00 | Poster fertigstellen |
 | 07.05. | 0:10 | Pflege Excelblatt, Mail an Betreuer |
 | 08.05. | 3:00 | Einarbeitung Modellverifizierung |
 | 10.05. | 1:00 | Einlesen theoretisches Modell, Verifizierung |
 | 11.05. | 0:30 | Treffen mit Betreuer |
-|  | 1:20 | Einarbeitung Modell |
+|        | 1:20 | Einarbeitung Modell |
 | 12.05. | 3:00 | Treffen, Einarbeitung Modell |
-|13.05.  | 1:30 | Einarbeitung Modell |
+| 13.05. | 1:30 | Einarbeitung Modell |
 | 14.05. | 4:00 | Einarbeitung Modell |
 | 15.05. | 2:30 | Einarbeitung Modell |
 | 18.05. | 2:30 | Treffen mit Betreuer, Maple Ableitungen Code durchgehen |
-| Stunden gesamt: | 70 |
+|        | 3:00 | LateX Modell aufschreiben, Maple Modell überprüfen |
+| 19.05. | 5:30 | Modellimplementierung weiter, Projektplan updaten, Quellen dokumentieren |
+| 20.05. | 0:15 | Ideen für Folein sammeln |
+| 21.05. | 2:30 | Paper zur numerischen Integration von Einheitsquaternionen raussuchen |
+| 22.05. | 3:30 | Folien besprechen, Präsentation erstellen |
+| 24.05. | 4:15 | Präsentation weitermachen |
+| 25.05. | 2:00 | Präsentation weiter |
+| Stunden gesamt: | 97 |

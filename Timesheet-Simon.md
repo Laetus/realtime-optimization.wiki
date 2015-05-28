@@ -33,5 +33,8 @@
 |         | 2    | Problemstellung mit Benedigt besprochen, Programm nach Fehlern durchsucht |
 | 19.5.   | 5    | Skript erstellt und mit Philipp SQP-Solver und Präsentation besprochen |
 | 20.5.   | 5    | Vorläufigen Matlab-Algorithmus erstellt |
-| 22.5.   | 2    | Präsentation mit Philipp vorbereitet
-| Gesamt Zeit: | 64.25  |  |
+| 22.5.   | 2    | Präsentation mit Philipp vorbereitet |
+| 26.5.   | 6    | Teamtreffen in der MI-Bibliothek |
+|         | 2    | Riccati mit weiteren Nebenbedingungen berechnet |
+| 27.5.   | 2    | KKT-Matrix mit weiteren Nebenbedingungen erstellt |
+| Gesamt Zeit: | 74.25  |  |

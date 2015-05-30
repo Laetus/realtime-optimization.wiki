@@ -33,5 +33,6 @@
 | 23.05   | 3.5  | Restliche Tests schreiben und versuchen MATLAB auf Server zu installieren | 
 | 25.05   | 1.5  | Tikz Skizzen |
 | 26.05   | 6    | Teammeeting, Vortrag |
+| 30.05   | 6    | Implementierung realtime_script, fminrt und Gerüst Riccati, alles ohne Tests, da die Matrizen noch richtig zusammengebastelt werden müssen, Export Timesheet für Midterm Abgabe |
 
-Summe 95 :  Stand 26.05
+Summe 101 :  Stand 30.05

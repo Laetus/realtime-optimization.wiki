@@ -25,5 +25,15 @@
 | 13.06   | 2    | Fehlerbehebung in der Automatisierung |
 | 15.06   | 2    | Code aufräumen und Ableitungen testen|
 | 16.06   | 2    | Fehlerbehebung in der state Variable|
+| 19.06   | 8.5  | Treffen |
+| 20.05	  | 1	 | Irgendwelche Fehler mit Philipp suchen |
+| 21.05	  | 8	 | Automatisierung zur Berechnung der Jacobi und Hesse - Matrix für Constraints |
+| 22.05   | 3    | Folien mit Annika entwerfen und texen |
+| 26.05   | 6    | Teammeeting, Vortrag |
+| 28.05   | 2   | Aufbau einer neuen Programmpfadstruktur zur Realisierung von Tests |
+| 29.05   | 3   | Poster Präsentation TUMMS |
+Summe 103.25 :  Stand 31.05
 
 
+
+ 

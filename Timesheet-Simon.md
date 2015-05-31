@@ -34,7 +34,9 @@
 | 19.5.   | 5    | Skript erstellt und mit Philipp SQP-Solver und Präsentation besprochen |
 | 20.5.   | 5    | Vorläufigen Matlab-Algorithmus erstellt |
 | 22.5.   | 2    | Präsentation mit Philipp vorbereitet |
-| 26.5.   | 6    | Teamtreffen in der MI-Bibliothek |
+| 26.5.   | 6    | Teamtreffen, Vortrag bearbeitet |
 |         | 2    | Riccati mit weiteren Nebenbedingungen berechnet |
 | 27.5.   | 2    | KKT-Matrix mit weiteren Nebenbedingungen erstellt |
-| Gesamt Zeit: | 74.25  |  |
+| 29.5.   | 2    | Nebenbedingungen umformuliert |
+| 30.5.   | 6    | Nebenbedingungen im Diehlpaper nachgeschlagen, wichtige Aspekte notiert |
+| Gesamt Zeit: | 82.25  |  |

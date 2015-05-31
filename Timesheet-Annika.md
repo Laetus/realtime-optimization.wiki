@@ -49,4 +49,7 @@
 | 22.05. | 3:30 | Folien besprechen, Präsentation erstellen |
 | 24.05. | 4:15 | Präsentation weitermachen |
 | 25.05. | 2:00 | Präsentation weiter |
-| Stunden gesamt: | 97 |
+| 26.05. | 4:45 | Präsentation weiter |
+| 27.05. | 1:15 | Präsentation weiter |
+| 29.05. | 4:00 | TUMMS, aufbauen, Stand betreuen; Time Schedule aktualisieren |
+| Stunden gesamt: | 93 |

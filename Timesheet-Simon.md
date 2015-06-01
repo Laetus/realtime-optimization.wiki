@@ -41,4 +41,5 @@
 | 29.5.   | 2    | Nebenbedingungen umformuliert |
 | 30.5.   | 6    | Nebenbedingungen im Diehlpaper nachgeschlagen, wichtige Aspekte notiert |
 | 31.5.   | 4    | MathWorks Skript zum Thema Constrained Nonlinear Optimization Algorithms gelesen und wichtige Merkmale notiert |
-| Gesamt Zeit: | 87  |  |
+|  1.6.   | 1    | Besprechung mit Sebastian |
+| Gesamt Zeit: | 88  |  |

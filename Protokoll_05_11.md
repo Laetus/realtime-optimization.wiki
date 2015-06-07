@@ -1,6 +1,6 @@
 Datum: 11.05.15 Zeit: 9:00 - 9:45
 
-Teilnehmer: Annika Benedikt Philipp simon (Sebastian)
+Teilnehmer: Annika Benedikt Philipp Simon (Sebastian)
 
 Protokollant: Philipp
 

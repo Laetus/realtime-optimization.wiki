@@ -33,6 +33,12 @@
 | 23.05   | 3.5  | Restliche Tests schreiben und versuchen MATLAB auf Server zu installieren | 
 | 25.05   | 1.5  | Tikz Skizzen |
 | 26.05   | 6    | Teammeeting, Vortrag |
-| 30.05   | 6    | Implementierung realtime_script, fminrt und Gerüst Riccati, alles ohne Tests, da die Matrizen noch richtig zusammengebastelt werden müssen, Export Timesheet für Midterm Abgabe |
+| 30.05   | 6    | Implementierung realtime_script, fminrt und Gerüst Riccati, alles ohne Tests, da die Matrizen noch richtig zusammengebastelt werden müssen, Export Timesheet für Midterm Abgabe | 01.06   | 1    | Betreuertreffen, kurzes Teammeeting |
+| 02.06   | 5    | Riccati ohne Constraints mit Simon implementieren |
+| 03.06   | 3    | Riccati weiter und Test schreiben |
+| 04.06   | 6    | Nachrechnen der Formeln von Simon und feststellen, dass der Fehler woanders sein muss |
+| 05.06   | 4    | Fehler eingrenzen und finden, Code aufräumen |
+| 07.06   | 1    | fminrt_mock erstellen, damit wir die Schnittstelle demnächst testen können |
 
-Summe 101 :  Stand 30.05
+
+Summe 120 :  Stand 07.06

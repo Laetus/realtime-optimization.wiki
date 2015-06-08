@@ -42,4 +42,7 @@
 | 30.5.   | 6    | Nebenbedingungen im Diehlpaper nachgeschlagen, wichtige Aspekte notiert |
 | 31.5.   | 4    | MathWorks Skript zum Thema Constrained Nonlinear Optimization Algorithms gelesen und wichtige Merkmale notiert |
 |  1.6.   | 1    | Besprechung mit Sebastian |
-| Gesamt Zeit: | 86.5  |  |
+|  4.6.   | 3    | Dimensionsfehler in der Riccatiformel gesucht und behoben |
+|  6.6.   | 2    | Riccatiformel mit zusätzlichen Constraints durchgerechnet |
+|  7.6.   | 2.5  | Formel durchgerechnet und Matlabskript von Philipp durchgelesen |
+| Gesamt Zeit: | 94  |  |

@@ -12,3 +12,4 @@ Besprochene Themen
 * Integrator besprochen und Ableitung erklärt
 * Besprechung des Vortrags
 * Feedback
+ * (Ergänzung Annika)

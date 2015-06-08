@@ -10,4 +10,5 @@ Besprochene Themen
 * weitere Constraints im Riccativerfahren besprochen
 * Constraints wählen durch Update der aktiven Menge
 * Integrator besprochen und Ableitung erklärt
-* Besprechung des Vortrags, Feedback
+* Besprechung des Vortrags
+* Feedback

@@ -57,7 +57,9 @@ Besprochene Themen
      * Folie 18: Evtl. andere Farben
      * Matlab-Ausgaben als Viedeo, gleich für verschiedene Auflösungen
      * insgesamt evtl. anderes Farbschema (rot-grün-Blindheit)
+     * Question-Abschnitt rauslassen?
+     * wichtigdte Paper im Vortrag zitieren, Qullen in der Fragerunde einblenden
      * zum Vortrag ansich:
           * besser weniger/keine Tafel
           * sehr laut und ZUM Publikum sprechen (evtl. vorher üben)
-          * nur für zeigen mit dem Pointer wegdrehen 
+          * nur für zeigen mit dem Pointer wegdrehen

@@ -19,6 +19,6 @@ Protokollant: Annika
       * Fragen an Sebastian:
          * wie soll der Abstract aussehen? (Beispiel vom letzten Jahr?)
          * mögliche Absprache mit dem Robust-Team?
-         * Viedo
+         * Video
          * Wind
 

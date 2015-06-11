@@ -52,4 +52,15 @@
 | 26.05. | 4:45 | Präsentation weiter |
 | 27.05. | 1:15 | Präsentation weiter |
 | 29.05. | 4:00 | TUMMS, aufbauen, Stand betreuen; Time Schedule aktualisieren |
+| 01.06. | 2:15 | Gespräch mit Betreuer, Einarbeitung in numerische Lösung von DGLs |
+| 02.06. | 5:15 | Theorie und programmierung Integrator |
+| 03.06. | 4:00 | M, n verstehen, Euler- und Runge-Kutta Verfahen implementieren |
+| 04.06. | 0:40 | weitere Überlegungen zu M, N |
+| 05.06. | 4:40 | Weitere Theorie und Programmierung zum Intgrator |
+| 06.06. | 0:50 | Dimension M, N |
+| 07.06. | 3:50 | Ableitung von M, N |
+| 08.06. | 4:10 | Betreuertreffen, Integrator besprechen, Protokoll ergänzen, Dokumentation |
+| 09.06. |||
+||||
+||||
 | Stunden gesamt: | 93 |

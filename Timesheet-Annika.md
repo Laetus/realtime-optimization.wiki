@@ -60,7 +60,7 @@
 | 06.06. | 0:50 | Dimension M, N |
 | 07.06. | 3:50 | Ableitung von M, N |
 | 08.06. | 4:10 | Betreuertreffen, Integrator besprechen, Protokoll ergänzen, Dokumentation |
-| 09.06. |||
-||||
-||||
-| Stunden gesamt: | 93 |
+| 09.06. | 4:25 | Gruppentreffen, Integrator besprechen, Implizites Runge-Kutta-Verfahren nachlesen und implementieren |
+| 10.06. | 5:00 | Integrator testen, Quaternionen-Norm |
+| 11.06. | 0:20 | Quaternionen-Norm |
+| Stunden gesamt: | 129 |

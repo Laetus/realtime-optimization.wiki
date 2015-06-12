@@ -45,4 +45,8 @@
 |  4.6.   | 3    | Dimensionsfehler in der Riccatiformel gesucht und behoben |
 |  6.6.   | 2    | Riccatiformel mit zusätzlichen Constraints durchgerechnet |
 |  7.6.   | 2.5  | Formel durchgerechnet und Matlabskript von Philipp durchgelesen |
-| Gesamt Zeit: | 94  |  |
+|  8.6.   | 1    | Besprechung mit Sebastian |
+|         | 2.5  | Formelbearbeitet, Matlabskript erweitert |
+|  9.6.   | 5    | Teambesprechung, Vortrag und Milestones besprochen, Mit Philipp Programm weitergeschrieben |
+| 10.6.   | 3    | Treffen mit Sebastian um über Riccati-Verfahren zu sprechen. Mit Philipp zusätzliche Constraints in Matlab-Riccati eingebaut |
+| Gesamt Zeit: | 105.5  |  |

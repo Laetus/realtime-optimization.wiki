@@ -39,6 +39,10 @@
 | 04.06   | 6    | Nachrechnen der Formeln von Simon und feststellen, dass der Fehler woanders sein muss |
 | 05.06   | 4    | Fehler eingrenzen und finden, Code aufräumen |
 | 07.06   | 1    | fminrt_mock erstellen, damit wir die Schnittstelle demnächst testen können |
+| 08.06   | 3    | Betreuertreffe und anschließend Ableitungen raussuchen für LDD, LD |
+| 09.06   | 4    | Meeting, weitere Planung, Protokolle schreiben |
+| 10.06   | 3    | Betreuermeeting (Riccati nur mit zusätzlichen control constraints), Implementierung) |
+| 13.06   | 3    | Debuggen, Riccati fertig, Jubel jubel |
 
 
-Summe 120 :  Stand 07.06
+Summe 133 :  Stand 13.06

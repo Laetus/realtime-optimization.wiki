@@ -63,4 +63,8 @@
 | 09.06. | 4:25 | Gruppentreffen, Integrator besprechen, Implizites Runge-Kutta-Verfahren nachlesen und implementieren |
 | 10.06. | 5:00 | Integrator testen, Quaternionen-Norm |
 | 11.06. | 0:20 | Quaternionen-Norm |
-| Stunden gesamt: | 129 |
+| 12.06. | 6:00 | Treffen mit Betreuer, Ableitung der DAE |
+| 13.06. | 1:00 | Dokumentation Sensitivitätsgleichungen an DAE anpassen |
+| 14.06. | 0:10 | Entwurf Abstract |
+| 15.06. | 1:00 | Ableitungen für ode15i |
+| Stunden gesamt: | 137 |

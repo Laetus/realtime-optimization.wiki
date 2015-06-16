@@ -49,4 +49,9 @@
 |         | 2.5  | Formelbearbeitet, Matlabskript erweitert |
 |  9.6.   | 5    | Teambesprechung, Vortrag und Milestones besprochen, Mit Philipp Programm weitergeschrieben |
 | 10.6.   | 3    | Treffen mit Sebastian um über Riccati-Verfahren zu sprechen. Mit Philipp zusätzliche Constraints in Matlab-Riccati eingebaut |
-| Gesamt Zeit: | 105.5  |  |
+| 11.6.   | 3    | mit zusätzliche Constraints weitergerechnet |
+| 13.6.   | 5    | verschiedene Ansätze zur Überprüfung des aktiven Sets durchgerechnet |
+| 15.6.   | 4    | Aufbau der Matrizen und Vektoren mit aktivem Set überlegt |
+| 16.6.   | 3.5  | Mit Philipp das aktive Set eingefügt und alle davon abhängigen Matrizen und Vektoren angepasst |
+|         | 2    | Änderung an Matrizenbesetzung mit aktivem Set einprogrammiert |
+| Gesamt Zeit: | 123  |  |

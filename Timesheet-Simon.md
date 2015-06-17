@@ -54,4 +54,5 @@
 | 15.6.   | 4    | Aufbau der Matrizen und Vektoren mit aktivem Set überlegt |
 | 16.6.   | 3.5  | Mit Philipp das aktive Set eingefügt und alle davon abhängigen Matrizen und Vektoren angepasst |
 |         | 2    | Änderung an Matrizenbesetzung mit aktivem Set einprogrammiert |
-| Gesamt Zeit: | 123  |  |
+| 17.6.   | 1    | große Hessematrix mit zusätzlichen Constraints aufgebaut um zu testen |
+| Gesamt Zeit: | 124  |  |

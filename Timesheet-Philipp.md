@@ -43,6 +43,9 @@
 | 09.06   | 4    | Meeting, weitere Planung, Protokolle schreiben |
 | 10.06   | 3    | Betreuermeeting (Riccati nur mit zusätzlichen control constraints), Implementierung) |
 | 13.06   | 3    | Debuggen, Riccati fertig, Jubel jubel |
+| 16.06   | 4    | Active Set |
+| 17.06   | 1    | Datentypen anpassen |
+| 18.06   tbc
 
 
-Summe 133 :  Stand 13.06
+Summe 138 :  Stand 17.06

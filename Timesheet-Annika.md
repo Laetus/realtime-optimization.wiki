@@ -67,4 +67,9 @@
 | 13.06. | 1:00 | Dokumentation Sensitivitätsgleichungen an DAE anpassen |
 | 14.06. | 0:10 | Entwurf Abstract |
 | 15.06. | 1:00 | Ableitungen für ode15i |
-| Stunden gesamt: | 137 |
+| 16.06. | 3:30 | Gruppentreffen, Ableitungen M, N |
+| 17.06. | 6:45 | Ableitungen für ode15i |
+| 18.06. | 1:30 | Sparse-Pattern für ode15i |
+| 19.06. | 1:30 | Umformunf DAE-Problem |
+| 20.06. | 1:15 | DAE-Script durcharbeiten |
+| Stunden gesamt: | 152 |

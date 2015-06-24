@@ -45,7 +45,10 @@
 | 13.06   | 3    | Debuggen, Riccati fertig, Jubel jubel |
 | 16.06   | 4    | Active Set |
 | 17.06   | 1    | Datentypen anpassen |
-| 18.06   tbc
+| 18.06   | 3    | weiter an fminrt mit Simon |
+| 19.06   | 5    | fminrt refactorn in eigene Klasse mit Tests |
+| 22.06   | 2    | Betreuermeeting und interne Besprechung |
+| 23.06   | 5    | Mergen und debuggen |
 
 
-Summe 138 :  Stand 17.06
+Summe 153 :  Stand 23.06

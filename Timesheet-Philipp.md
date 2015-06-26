@@ -49,6 +49,8 @@
 | 19.06   | 5    | fminrt refactorn in eigene Klasse mit Tests |
 | 22.06   | 2    | Betreuermeeting und interne Besprechung |
 | 23.06   | 5    | Mergen und debuggen |
+| 24.06   | 4    | Debuggen und Test für Costs |
+| 26.06   | 7    | Debuggen und Test für Lagrange |
 
 
-Summe 153 :  Stand 23.06
+Summe 164 :  Stand 23.06

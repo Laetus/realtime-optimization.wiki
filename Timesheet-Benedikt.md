@@ -31,8 +31,31 @@
 | 22.05   | 3    | Folien mit Annika entwerfen und texen |
 | 26.05   | 6    | Teammeeting, Vortrag |
 | 28.05   | 2   | Aufbau einer neuen Programmpfadstruktur zur Realisierung von Tests |
-| 29.05   | 3   | Poster Präsentation TUMMS |
-Summe 103.25 :  Stand 31.05
+| 29.05 | 4 | TUMMS |
+| 01.06 | 2.5 | Gespräch mit Betreuer, Einarbeitung in numerische Lösung von DGLs |
+| 02.06 | 5 | Theorie und programmierung Integrator |
+| 03.06 | 4 | M, n verstehen, Euler- und Runge-Kutta Verfahen implementieren |
+| 04.06 | 1| weitere Überlegungen zu M, N |
+| 05.06 | 5| Programmierung des Integrator |
+| 06.06 | 1 | Dimension M, N |
+| 07.06 | 3.5 | Ableitung von M, N |
+| 08.06 | 4 | Betreuertreffen, Integratorimplementierung|
+| 09.06 | 4.5 | Gruppentreffen, Anpassung des von Annika RungeKuttaverfahren |
+| 10.06 | 5 | Integrator testen, Quaternionen-Norm |
+| 12.06 | 6 | Treffen mit Betreuer, Ableitung der DAE |
+| 15.06 | 1 | Ableitungen für ode15i implementieren |
+| 16.06 | 3.5 | Gruppentreffen, Ableitungen M, N |
+| 17.06 | 7 | Ableitungen für ode15i |
+| 18.06 | 3 | Implementierung des Sparse-Pattern für ode15i |
+| 19.06 | 1.5 | Umformunf DAE-Problem |
+| 20.06 | 1 | DAE-Script durcharbeiten |
+| 22.06 | 5 | Implementierung der Jacobimatrix für ode15i |
+| 23.06 | 5 | Implementierung ode15i |
+| 24.06 | 6 | Implementierung ode15s und Betreuertreffen |
+| 25.06 | 4 | Implementierung ode15s und Betreuertreffen |
+| 26.06 | 4 | Testen der Verfahren mit den Skript odeQuad|
+| 28.06 | 8 | Implementierung und Erweiterung der Verfahren ode45 und ode15s |
+Summe 194.5 :  Stand 28.06
 
 
 

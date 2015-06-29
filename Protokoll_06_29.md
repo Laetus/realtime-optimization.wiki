@@ -15,5 +15,10 @@ Protokollant: Philipp
       * Außerdem muss man sich über die Visualisierung noch ein paar Gedanken machen, da viele Informationen (Wind, Bewegung des Skifahrers, Position und Ausrichtung des Quadrocopters) gezeigt werden müssen
       
    * Code sollte bei Abgabe nicht übermäßig häßlich sein
-   * Diverse Probleme mit LaTeX
+   
+
+Aufgaben:
+   * Bene, Philipp: debugging
+   * Simon, Annika: Präsentation 
+
 

@@ -51,6 +51,9 @@
 | 23.06   | 5    | Mergen und debuggen |
 | 24.06   | 4    | Debuggen und Test für Costs |
 | 26.06   | 7    | Debuggen und Test für Lagrange |
+| 29.06   | 8    | Numerisches Ableiten der Solver und Tests Lagrange an neue Solver anpassen |
+
+
 
 
 Summe 164 :  Stand 23.06

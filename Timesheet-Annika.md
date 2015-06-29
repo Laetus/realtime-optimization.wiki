@@ -72,4 +72,13 @@
 | 18.06. | 1:30 | Sparse-Pattern für ode15i |
 | 19.06. | 1:30 | Umformunf DAE-Problem |
 | 20.06. | 1:15 | DAE-Script durcharbeiten |
-| Stunden gesamt: | 152 |
+| 21.06. | 2:00 | Ideen Abstract, Endterm Presentation, ode15i |
+| 22.06. | 5:30 | Betreuertreffen, ODE15i implementierung |
+| 23.06. | 6:30 | Gruppentreffen, Abstract, Vortrag, ode15i |
+| 24.06. | 1:30 | Fehlersuche M, N |
+| 25.06. | 4:00 | DAEs, M, N |
+| 26.06. | 4:00 | Betreuergespräch, neue Ideem vür Quaternionen, DAE |
+| 27.06. | 3:30 | neue Ableitungen für M, N |
+| 28.06. | 8:00 | Vortrag Ideen und texen |
+| 29.06. | 3:00 | Betreuertrffen, Vortrag weiter |
+| Stunden gesamt: | 190 |

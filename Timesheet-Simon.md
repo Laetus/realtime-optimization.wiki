@@ -55,4 +55,9 @@
 | 16.6.   | 3.5  | Mit Philipp das aktive Set eingefügt und alle davon abhängigen Matrizen und Vektoren angepasst |
 |         | 2    | Änderung an Matrizenbesetzung mit aktivem Set einprogrammiert |
 | 17.6.   | 1    | große Hessematrix mit zusätzlichen Constraints aufgebaut um zu testen |
-| Gesamt Zeit: | 124  |  |
+| 22.6.   | 0.5  | Besprechung mit Sebastian |
+| 23.6.   | 6    | Neue Kostenfunktion und Ableitungen erstellt. Diese in Lagrange eingefügt. Vortrag bearbeitet |
+| 24.6.   | 3    | Costs durchgearbeitet und an die neue Funktion angepasst |
+| 26.6.   | 5.5  | Debuggen und Test für Lagrange |
+| 27.6.   | 3.5  | Fehler im Testskript gesucht |
+| Gesamt Zeit: | 132.5  |  |

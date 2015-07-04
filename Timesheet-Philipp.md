@@ -52,8 +52,15 @@
 | 24.06   | 4    | Debuggen und Test für Costs |
 | 26.06   | 7    | Debuggen und Test für Lagrange |
 | 29.06   | 8    | Numerisches Ableiten der Solver und Tests Lagrange an neue Solver anpassen |
+| 30.06   | 8    | Wöchentliches Teamtreffen, debuggen um script zum Laufen zu bringen|
+| 01.07   | 3    | Debuggen |
+| 02.07   | 5    | Debuggen mit Bene, ENDLICH ERGEBNISSE :-) :+1:  |
+| 03.07   | 4    | Sourcecode mit Git aufräumen und Vergleich Riccati zu Backslash |
+| 04.07   | 6    | Implementierung von neuen Approximationen und Beispiel Skifahrer |
 
 
 
 
-Summe 172 :  Stand 29.06
+
+
+Summe 198 :  Stand 29.06

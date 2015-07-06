@@ -1,5 +1,5 @@
-Datum: 22.06.15
-Zeit: 9:00 - 10:30
+Datum: 29.06.15
+Zeit: 9:00 - 10:00
 
 Teilnehmer: Annika Bene Philipp Simon (Sebastian)
 

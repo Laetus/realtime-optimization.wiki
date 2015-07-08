@@ -60,4 +60,14 @@
 | 24.6.   | 3    | Costs durchgearbeitet und an die neue Funktion angepasst |
 | 26.6.   | 5.5  | Debuggen und Test für Lagrange |
 | 27.6.   | 3.5  | Fehler im Testskript gesucht |
-| Gesamt Zeit: | 132.5  |  |
+| 29.6.   | 0.5  | Besprechung mit Sebastian |
+| 30.6.   | 8    | Matlab-Skript debuggen und Vortrag vorbereitet |
+|  1.7.   | 3    | Mindmap mit Annika besprochen und Vortrag gegliedert |
+|  2.7.   | 5    | Tikz-Skript gelesen und über Mindmap Darstellung in LaTeX informiert |
+|         | 2.5  | Mindmap erstellt |
+|  6.7.   | 1    | Besprechung mit Sebastian |
+|         | 5    | Tikz-Skript gelesen und über Funktionen Plots informiert |
+|         | 3.5  | Beispielfunktionen erstellt und an Vortrag angepasst |
+|  7.7.   | 4    | Teambesprechung und Vortrag bearbeitet |
+|         | 2    | Probevortrag im Hochbrück-Hörsaal |
+| Gesamt Zeit: | 167  |  |

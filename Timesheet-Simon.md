@@ -73,4 +73,4 @@
 |  8.7.   | 3    | Vortrag geübt |
 |  9.7.   | 2    | Probevortrag im Vandalia |
 | 10.7.   | 2    | Probevortrag |
-| Gesamt Zeit: | 174  |  |
+| Gesamt Zeit: | 184  |  |

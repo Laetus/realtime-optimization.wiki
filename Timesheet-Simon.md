@@ -70,4 +70,7 @@
 |         | 3.5  | Beispielfunktionen erstellt und an Vortrag angepasst |
 |  7.7.   | 4    | Teambesprechung und Vortrag bearbeitet |
 |         | 2    | Probevortrag im Hochbrück-Hörsaal |
-| Gesamt Zeit: | 167  |  |
+|  8.7.   | 3    | Vortrag geübt |
+|  9.7.   | 2    | Probevortrag im Vandalia |
+| 10.7.   | 2    | Probevortrag |
+| Gesamt Zeit: | 174  |  |

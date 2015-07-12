@@ -57,10 +57,10 @@
 | 02.07   | 5    | Debuggen mit Bene, ENDLICH ERGEBNISSE :-) :+1:  |
 | 03.07   | 4    | Sourcecode mit Git aufräumen und Vergleich Riccati zu Backslash |
 | 04.07   | 6    | Implementierung von neuen Approximationen und Beispiel Skifahrer |
+| 06.07   | 8    | Arbeit an den Beispielen für den Vortrag  |
+| 07.07   | 6    | weiter mit den Beispielen für Vortrag, Horizon und Approx |
+| 08.07   | 8    | Beispiele Vortrag, Vortrag üben |
+| 09.07   | 6    | Vortrag üben, Visualisierung (Wind und Fehler Plots in das Fenster) |
+| 10.07   | 7    | Screencasts, Fee suchen, Votrag üben, Screencasts komprimieren|
 
-
-
-
-
-
-Summe 198 :  Stand 29.06
+Summe 233 :  Stand 11.07

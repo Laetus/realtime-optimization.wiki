@@ -54,7 +54,22 @@
 | 24.06 | 6 | Implementierung ode15s und Betreuertreffen |
 | 25.06 | 4 | Implementierung ode15s und Betreuertreffen |
 | 26.06 | 4 | Testen der Verfahren mit den Skript odeQuad|
-| 28.06 | 8 | Implementierung und Erweiterung der Verfahren ode45 und ode15s |
+| 28.06 | 7 | Implementierung und Erweiterung der Verfahren ode45 und ode15s |
+| 29.06 | 5 | Implementierung der Testumgebung TestInv für die verschiedene Integratoren|
+| 30.06 | 6 | Vereinigung der Realtimewelt mit den Solver |
+| 01.06 | 6 | Letzte Korrekturen mit Philipp vorgenommen |
+| 02.06 | 5 | fmincon mit Hilfe von Sebastian zum Laufen gebracht |
+| 03.07 | 5 | Betreuertreffen und Erweiterung der Klasse BasisQDyn durch QuadrocopterExt  + FTilde entfernt |
+| 05.07 | 5 | Tests in QuadrocopterExt + ode15s Solver eingebaut |
+| 06.07 | 5 | Betreuertreffen, vervollständigen des Windmodells in fmincon Ansatz |
+| 07.07 | 8 | Gruppentreffen, Vergleich zwischen fmincon und Realtime Ansatz + Vortrag üben |
+| 08.07 | 5 | Quad4Anim.fig angepasst, Berechnung + Plot  von fmincon und Realtime Ansatz anhand eines Jumps |
+| 09.07 | 3 | Quad4Anim.fig an 16:9 angepasst, Vortrag üben, Speicherung der Winddaten, Plot fuer Videos vorbereiten |
+| 10.07 |3 | Vortrag üben, Letze Videos erstellen |
+| 12.07 |2 | Letzte Kommentare im Quellcode hinzugefügt + Durchlaufen der Tests + Timesheet aktualisiert|
+Summe 251: Stand 12.07. 
+
+
 Summe 194.5 :  Stand 28.06
 
 

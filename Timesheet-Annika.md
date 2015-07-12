@@ -81,4 +81,15 @@
 | 27.06. | 3:30 | neue Ableitungen für M, N |
 | 28.06. | 8:00 | Vortrag Ideen und texen |
 | 29.06. | 3:00 | Betreuertrffen, Vortrag weiter |
-| Stunden gesamt: | 190 |
+| 30.06. | 8:00 | Gruppentreffen Vortragsfolien weiter |
+| 01.07. | 3:20 | bewegtes Inertialsystem nachschauen |
+| 02.07. | 1:20 | Vortrag weiter machen |
+| 03.07. | 0:30 | Betreuertraffen |
+| 04.07. | 1:20 | Windmodell Parameter erarbeiten |
+| 05.07. | 2:20 | Vortrag, Dateien aufräumen |
+| 06.07. | 3:00 | Treffen mit Betreuer, Wind in Modell einbauen |
+| 07.07. | 7:00 | Vortrag: Plots einbauen, üben, Feinschliff |
+| 08.07. | 5:50 | Plots bearbeitn |
+| 09.07. | 4:00 | Vortrag üben, verbessern |
+| 10.07. | 3:30 | Karteikarten schreiben, Vortrag üben |
+| Stunden gesamt: | 230 |

@@ -51,7 +51,7 @@
 | 20.06 | 1 | DAE-Script durcharbeiten |
 | 22.06 | 5 | Implementierung der Jacobimatrix für ode15i |
 | 23.06 | 5 | Implementierung ode15i |
-| 24.06 | 6 | Implementierung ode15s und Betreuertreffen |
+| 24.06 | 4 | Implementierung ode15s und Betreuertreffen |
 | 25.06 | 4 | Implementierung ode15s und Betreuertreffen |
 | 26.06 | 4 | Testen der Verfahren mit den Skript odeQuad|
 | 28.06 | 7 | Implementierung und Erweiterung der Verfahren ode45 und ode15s |
@@ -67,10 +67,8 @@
 | 09.07 | 3 | Quad4Anim.fig an 16:9 angepasst, Vortrag üben, Speicherung der Winddaten, Plot fuer Videos vorbereiten |
 | 10.07 |3 | Vortrag üben, Letze Videos erstellen |
 | 12.07 |2 | Letzte Kommentare im Quellcode hinzugefügt + Durchlaufen der Tests + Timesheet aktualisiert|
-Summe 251: Stand 12.07. 
+Summe 250: Stand 12.07. 
 
-
-Summe 194.5 :  Stand 28.06
 
 
 
